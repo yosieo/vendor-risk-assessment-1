@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style>
+<rect x="1" y="1" width="958" height="468" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="40" y="195" width="220" height="80" rx="40" fill="#0f172a" stroke="#0f172a" stroke-width="2"/>
+<text x="150.0" y="241.3" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">🏢 New vendor</text>
+<rect x="420" y="40" width="500" height="96" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="440" y="68.3" text-anchor="start" font-size="18" font-weight="700" fill="#1e3a8a">🔐 DORA</text>
+<text x="440" y="94.3" text-anchor="start" font-size="18" font-weight="400" fill="#1e3a8a">+ RTS 2024/1773, 2025/532</text>
+<text x="440" y="120.3" text-anchor="start" font-size="18" font-weight="400" fill="#1e3a8a" font-style="italic">IT vendors and subcontractors</text>
+<path d="M260 235 H328 Q340 235 340 223 V100.0 Q340 88.0 352 88.0 H416" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="420" y="158" width="500" height="76" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="440" y="189.3" text-anchor="start" font-size="18" font-weight="700" fill="#4c1d95">🤝 EBA/GL/2019/02</text>
+<text x="440" y="215.3" text-anchor="start" font-size="18" font-weight="400" fill="#4c1d95" font-style="italic">Outsourcing</text>
+<path d="M260 235 H328 Q340 235 340 223 V208.0 Q340 196.0 352 196.0 H416" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="420" y="256" width="500" height="76" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="440" y="287.3" text-anchor="start" font-size="18" font-weight="700" fill="#064e3b">🇪🇺 GDPR</text>
+<text x="440" y="313.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b" font-style="italic">Processors, DPAs, transfers outside the EU</text>
+<path d="M260 235 H328 Q340 235 340 247 V282.0 Q340 294.0 352 294.0 H416" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="420" y="354" width="500" height="76" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+<text x="440" y="385.3" text-anchor="start" font-size="18" font-weight="700" fill="#831843">🚀 NPAP</text>
+<text x="440" y="411.3" text-anchor="start" font-size="18" font-weight="400" fill="#831843" font-style="italic">New products and big changes</text>
+<path d="M260 235 H328 Q340 235 340 247 V380.0 Q340 392.0 352 392.0 H416" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

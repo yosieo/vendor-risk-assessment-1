@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="440" viewBox="0 0 1700 440">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="0.55" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="0" y="0" width="1700" height="440" rx="44"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; fill: #fff; }
+    .title { font-size: 72px; font-weight: 800; }
+    .sub { font-size: 34px; font-weight: 400; fill-opacity: 0.95; }
+    .pill { font-size: 26px; font-weight: 700; }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1700" height="440" fill="url(#bg)"/>
+    <circle cx="1560" cy="70" r="250" fill="#fff" fill-opacity="0.08"/>
+    <circle cx="1380" cy="420" r="160" fill="#fff" fill-opacity="0.07"/>
+  </g>
+
+  <text class="title" x="110" y="185">Third-Party Risk Assessment</text>
+  <text class="sub" x="110" y="250">A guided vendor risk assessment that anyone finds easy</text>
+  <text class="sub" x="110" y="298">to complete with the right information, and auditors can trust</text>
+
+  <g>
+    <rect x="110" y="340" width="262" height="60" rx="30" fill="#fff" fill-opacity="0.18"/>
+    <text class="pill" x="241" y="379" text-anchor="middle">🧭  Guided wizard</text>
+    <rect x="392" y="340" width="282" height="60" rx="30" fill="#fff" fill-opacity="0.18"/>
+    <text class="pill" x="533" y="379" text-anchor="middle">🚦  Clear risk gaps</text>
+    <rect x="694" y="340" width="302" height="60" rx="30" fill="#fff" fill-opacity="0.18"/>
+    <text class="pill" x="845" y="379" text-anchor="middle">🤖  AI-assisted build</text>
+  </g>
+
+  <g fill="#fff" fill-opacity="0.12" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1470 120 L1570 158 V245 C1570 308 1528 350 1470 370 C1412 350 1370 308 1370 245 V158 Z"/>
+    <path d="M1423 248 L1458 283 L1520 218" fill="none"/>
+  </g>
+</svg>

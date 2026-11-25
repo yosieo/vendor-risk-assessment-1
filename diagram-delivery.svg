@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="180" viewBox="0 0 1280 180">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style>
+<rect x="1" y="1" width="1278" height="178" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="40" y="35" width="230" height="110" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="60" y="70.3" text-anchor="start" font-size="18" font-weight="700" fill="#064e3b">1️⃣ Starter questions</text>
+<text x="60" y="96.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b">+ guided wizard</text>
+<text x="60" y="122.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b">✅ Done</text>
+<rect x="310" y="35" width="230" height="110" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="330" y="70.3" text-anchor="start" font-size="18" font-weight="700" fill="#064e3b">2️⃣ Result page</text>
+<text x="330" y="96.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b">+ PDF export</text>
+<text x="330" y="122.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b">✅ Done</text>
+<path d="M270 90 L306 90" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="580" y="35" width="230" height="110" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="600" y="83.3" text-anchor="start" font-size="18" font-weight="700" fill="#064e3b">3️⃣ Hand-offs</text>
+<text x="600" y="109.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b">✅ Done</text>
+<path d="M540 90 L576 90" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="850" y="35" width="230" height="110" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="870" y="83.3" text-anchor="start" font-size="18" font-weight="700" fill="#064e3b">4️⃣ Coverage view</text>
+<text x="870" y="109.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b">✅ Done</text>
+<path d="M810 90 L846 90" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M1080 90 L1116 90" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="1120" y="50" width="120" height="80" rx="40" fill="#0f172a" stroke="#0f172a" stroke-width="2"/>
+<text x="1180.0" y="96.3" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">🚀 Live</text>
+</svg>

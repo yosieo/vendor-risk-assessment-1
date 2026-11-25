@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="490" viewBox="0 0 1140 490">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style>
+<rect x="1" y="1" width="1138" height="488" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="40" y="30" width="320" height="430" rx="18" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="62" y="78" font-size="20" font-weight="800" fill="#1e3a8a">🙋 Requester</text>
+<rect x="410" y="30" width="320" height="430" rx="18" fill="#faf5ff" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="432" y="78" font-size="20" font-weight="800" fill="#4c1d95">🧑‍💼 Experts</text>
+<rect x="780" y="30" width="320" height="430" rx="18" fill="#f0fdf4" stroke="#86efac" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="802" y="78" font-size="20" font-weight="800" fill="#14532d">✅ Admin</text>
+<rect x="70" y="120" width="260" height="80" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="90" y="153.3" text-anchor="start" font-size="18" font-weight="700" fill="#1e3a8a">1️⃣ Starter questions</text>
+<text x="90" y="179.3" text-anchor="start" font-size="18" font-weight="400" fill="#1e3a8a">5 quick questions</text>
+<rect x="70" y="265" width="260" height="110" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="90" y="300.3" text-anchor="start" font-size="18" font-weight="700" fill="#1e3a8a">2️⃣ Guided wizard</text>
+<text x="90" y="326.3" text-anchor="start" font-size="18" font-weight="400" fill="#1e3a8a">14 topics, one per screen</text>
+<text x="90" y="352.3" text-anchor="start" font-size="18" font-weight="400" fill="#1e3a8a">💾 Save and continue later</text>
+<path d="M200 200 L200 261" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="440" y="120" width="260" height="80" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="460" y="153.3" text-anchor="start" font-size="18" font-weight="700" fill="#78350f">3️⃣ Result page</text>
+<text x="460" y="179.3" text-anchor="start" font-size="18" font-weight="400" fill="#78350f">🟢 🟠 🔴 per area</text>
+<rect x="440" y="280" width="260" height="80" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="460" y="313.3" text-anchor="start" font-size="18" font-weight="700" fill="#4c1d95">4️⃣ Hand-offs</text>
+<text x="460" y="339.3" text-anchor="start" font-size="18" font-weight="400" fill="#4c1d95">Legal · InfoSec · DPO</text>
+<path d="M570 200 L570 276" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="810" y="280" width="260" height="80" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="830" y="313.3" text-anchor="start" font-size="18" font-weight="700" fill="#064e3b">5️⃣ Sign-off</text>
+<text x="830" y="339.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b">📄 PDF report</text>
+<path d="M330 320 H373 Q385 320 385 308 V172 Q385 160 397 160 H436" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M700 320 L806 320" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

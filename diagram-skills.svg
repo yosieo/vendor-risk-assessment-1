@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style>
+<rect x="1" y="1" width="1198" height="438" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="40" y="30" width="350" height="380" rx="18" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="62" y="78" font-size="20" font-weight="800" fill="#1e3a8a">⚖️ Compliance</text>
+<rect x="60" y="110" width="310" height="70" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="80" y="151.3" text-anchor="start" font-size="18" font-weight="400" fill="#1e3a8a">📜 Regulatory knowledge</text>
+<rect x="60" y="205" width="310" height="70" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="80" y="246.3" text-anchor="start" font-size="18" font-weight="400" fill="#1e3a8a">🎚️ Risk-based thinking</text>
+<rect x="60" y="300" width="310" height="70" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="80" y="341.3" text-anchor="start" font-size="18" font-weight="400" fill="#1e3a8a">🏛️ Governance design</text>
+<rect x="420" y="30" width="350" height="380" rx="18" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="442" y="78" font-size="20" font-weight="800" fill="#831843">🎨 Design</text>
+<rect x="440" y="110" width="310" height="70" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+<text x="460" y="151.3" text-anchor="start" font-size="18" font-weight="400" fill="#831843">✍️ Plain-language writing</text>
+<rect x="440" y="205" width="310" height="70" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+<text x="460" y="246.3" text-anchor="start" font-size="18" font-weight="400" fill="#831843">🧩 Process and service design</text>
+<rect x="800" y="30" width="350" height="380" rx="18" fill="#f0fdf4" stroke="#86efac" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="822" y="78" font-size="20" font-weight="800" fill="#14532d">🚀 Delivery</text>
+<rect x="820" y="110" width="310" height="70" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="840" y="151.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b">📋 Product ownership</text>
+<rect x="820" y="205" width="310" height="70" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="840" y="246.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b">🤖 Working with AI tools</text>
+<rect x="820" y="300" width="310" height="70" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="840" y="341.3" text-anchor="start" font-size="18" font-weight="400" fill="#064e3b">📣 Stakeholder communication</text>
+</svg>

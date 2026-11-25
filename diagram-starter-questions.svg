@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="520" viewBox="0 0 1060 520">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style>
+<rect x="1" y="1" width="1058" height="518" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<polygon points="70,255 100,200 210,200 240,255 210,310 100,310" fill="#0f172a"/><text x="155" y="249" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">🔎 5 starter</text><text x="155" y="275" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">questions</text>
+<rect x="330" y="40" width="390" height="70" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="350" y="81.3" text-anchor="start" font-size="18" font-weight="400" fill="#334155">Is it an IT or ICT service?</text>
+<rect x="790" y="40" width="230" height="70" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="810" y="81.3" text-anchor="start" font-size="18" font-weight="700" fill="#1e3a8a">🔐 DORA</text>
+<path d="M240 255 H273 Q285 255 285 243 V87 Q285 75 297 75 H326" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M720 75 L786 75" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="330" y="130" width="390" height="70" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="350" y="171.3" text-anchor="start" font-size="18" font-weight="400" fill="#334155">Do they do work we would otherwise do?</text>
+<rect x="790" y="130" width="230" height="70" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="810" y="171.3" text-anchor="start" font-size="18" font-weight="700" fill="#4c1d95">🤝 EBA outsourcing</text>
+<path d="M240 255 H273 Q285 255 285 243 V177 Q285 165 297 165 H326" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M720 165 L786 165" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="330" y="220" width="390" height="70" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="350" y="261.3" text-anchor="start" font-size="18" font-weight="400" fill="#334155">Do they handle personal data?</text>
+<rect x="790" y="220" width="230" height="70" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="810" y="261.3" text-anchor="start" font-size="18" font-weight="700" fill="#064e3b">🇪🇺 GDPR</text>
+<path d="M240 255 H326" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M720 255 L786 255" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="330" y="310" width="390" height="70" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="350" y="351.3" text-anchor="start" font-size="18" font-weight="400" fill="#334155">Is it a new product or big change?</text>
+<rect x="790" y="310" width="230" height="70" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+<text x="810" y="351.3" text-anchor="start" font-size="18" font-weight="700" fill="#831843">🚀 NPAP</text>
+<path d="M240 255 H273 Q285 255 285 267 V333 Q285 345 297 345 H326" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M720 345 L786 345" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="330" y="400" width="390" height="70" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="350" y="441.3" text-anchor="start" font-size="18" font-weight="400" fill="#334155">None of these apply</text>
+<rect x="790" y="400" width="230" height="70" rx="14" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="810" y="441.3" text-anchor="start" font-size="18" font-weight="700" fill="#334155">✅ Light assessment</text>
+<path d="M240 255 H273 Q285 255 285 267 V423 Q285 435 297 435 H326" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M720 435 L786 435" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>
